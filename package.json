@@ -1,0 +1,17 @@
+{
+  "name": "lite-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx agent.ts",
+    "start": "tsx agent.ts"
+  },
+  "dependencies": {
+    "openai": "^4.70.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}

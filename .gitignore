@@ -1,0 +1,8 @@
+node_modules/
+go-agent/lite-agent
+.env
+.env.*
+dist/
+coverage/
+*.log
+.DS_Store
